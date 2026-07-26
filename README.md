@@ -18,15 +18,17 @@ if you want to collab or just talk tech, reach out — i’m always down to nerd
 ### what i know
 
 **languages:**  
-`typescript` · `javascript` · `html5` · `css3` · `python` · `c`  
+`typescript` · `javascript` · `python` · `java` · `c` · `html5` · `css3`
 
 **frameworks & libraries:**  
-`react` · `tanstack` · `node.js` · `express.js` · `mongodb`  
+`next.js` · `react` · `node.js` · `express.js`
+
+**databases & infra:**  
+`postgresql` · `prisma` · `mongodb` · `docker`
 
 **tools & services:**  
 `bash` · `git` · `github` · `n8n`  
-
-*(and a dangerous amount of config files)*  
+*(and a dangerous amount of config files)*
 
 ---
 
