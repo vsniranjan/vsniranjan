@@ -4,6 +4,8 @@
 
 ---
 
+[portfolio](https://www.niranjanvs.in) · [projects](https://www.niranjanvs.in/projects) · [writing](https://www.niranjanvs.in/blog)
+
 ### me  
 i’m a cs student obsessed with how computers *actually* work.  
 i spend way too much time tweaking configs, breaking things on purpose, and pretending it’s all part of the learning process.  
