@@ -4,7 +4,7 @@
 
 ---
 
-[portfolio](https://www.niranjanvs.in) · [projects](https://www.niranjanvs.in/projects) · [writing](https://www.niranjanvs.in/blog)
+[portfolio](https://www.niranjanvs.in) · [projects](https://www.niranjanvs.in/projects)
 
 ### me  
 i’m a cs student obsessed with how computers *actually* work.  
